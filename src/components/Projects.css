@@ -1,0 +1,164 @@
+
+.projects-section {
+  width: 100%;
+  padding: 100px 8%;
+  background: var(--bg-color);
+  color: var(--text-color);
+}
+
+.projects-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.projects-heading {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.projects-heading > span {
+  color: #a78bfa;
+  font-size: 13px;
+  letter-spacing: 4px;
+  font-weight: 600;
+}
+
+.projects-heading h2 {
+  font-size: 42px;
+  margin: 15px 0;
+}
+
+.projects-heading h2 strong {
+  color: #a78bfa;
+}
+
+.projects-heading p {
+  color: #999;
+  font-size: 15px;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.project-card {
+  position: relative;
+  padding: 30px;
+  border: 1px solid rgba(167, 139, 250, 0.2);
+  border-radius: 18px;
+  background: rgba(167, 139, 250, 0.04);
+  transition: 0.35s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  border-color: #a78bfa;
+  box-shadow: 0 15px 40px rgba(167, 139, 250, 0.12);
+}
+
+.project-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #a78bfa;
+  margin-bottom: 30px;
+}
+
+.project-number {
+  font-size: 28px;
+  font-weight: 700;
+  opacity: 0.5;
+}
+
+.project-category {
+  color: #a78bfa;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.project-card h3 {
+  font-size: 23px;
+  margin: 12px 0;
+}
+
+.project-description {
+  color: #aaa;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+  flex-grow: 1;
+}
+
+.project-technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.project-technologies span {
+  background: rgba(167, 139, 250, 0.12);
+  color: #c4b5fd;
+  padding: 7px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+}
+
+.project-status {
+  color: #aaa;
+  font-size: 12px;
+  margin-bottom: 20px;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.project-links a {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: white;
+  text-decoration: none;
+  background: #7c3aed;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 12px;
+  transition: 0.3s;
+}
+
+.project-links a:hover {
+  background: #6d28d9;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 1000px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .projects-section {
+    padding: 70px 5%;
+  }
+
+  .projects-heading h2 {
+    font-size: 30px;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.github-symbol {
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
